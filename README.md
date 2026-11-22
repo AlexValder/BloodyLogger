@@ -1,6 +1,10 @@
 # BloodyLogger
 Simple extensible logger for Godot 4.x
 
+## Archive Notice
+
+I'm archiving this repository since I no longer plan on updating it (and honestly wasn't updating it at all). If you really like this for some reason, feel free to use or fork this thing.
+
 ## Usage
 
 **Note**: You should add `addons/bloody_logger/logger.gd` as Autoload
